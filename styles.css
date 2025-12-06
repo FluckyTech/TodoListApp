@@ -1,0 +1,45 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+
+}
+
+.container{
+    background: white ;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(red, green, blue, alpha);
+    width: 300px;
+}
+
+ul{
+    list-style-type: none;
+    padding: 0;
+}
+
+li{
+    background: #eee;
+    margin: 5px 0;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+
+
+}
+
+li.completed{
+    text-decoration: line-through;
+    color: #888;
+}
+button.delete-btn{
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
